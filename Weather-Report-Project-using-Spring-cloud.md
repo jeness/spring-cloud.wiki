@@ -1,4 +1,15 @@
-`micro-weather-eureka-server` `msa-weather-collection-eureka-feign` `msa-weather-data-eureka` `msa-weather-city-eureka` `msa-weather-report-eureka-feign-gateway-hystrix` `msa-weather-eureka-client-zuul`
+```
+micro-weather-eureka-server    port=8761
+msa-weather-collection-eureka-feign     port=8081
+msa-weather-collection-eureka-feign     port=8082
+msa-weather-data-eureka    port=8083
+msa-weather-data-eureka    port=8084
+msa-weather-city-eureka    port=8085
+msa-weather-city-eureka    port=8086
+msa-weather-report-eureka-feign-gateway-hystrix    port=8087
+msa-weather-report-eureka-feign-gateway-hystrix    port=8088
+msa-weather-eureka-client-zuul    port=8089
+```
 Techs: 
 1. Use Eureka Server and Eureka Client to implement service discovery and service registration.
 2. Use OpenFeign to implement a client-side load balancer
