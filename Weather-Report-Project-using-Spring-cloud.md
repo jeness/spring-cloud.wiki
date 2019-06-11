@@ -17,11 +17,11 @@ Techs:
 4. Use Config Server and Config Client to implement externalized configuration to have a central place to manage external properties for applications across all environments.
 5. Use Hystrix Circuit Breaker to implement fallback method. If there is such a failure, it will open the circuit and forward the call to a fallback method.
 
-只有collection 和 report两者是service comsumer，会使用到其他的data和city的API。
-data和city都是service provider
-数据采集微服务在天气数据同步任务中，依赖于城市数据API微服务
-天气预报微服务查询天气信息，依赖于天气数据API微服务
-天气预报微服务提供的城市列表，依赖于城市数据API微服务
++ 只有collection 和 report两者是service comsumer，会使用到其他的data和city的API。
++ data和city都是service provider
++ 数据采集微服务在天气数据同步任务中，依赖于城市数据API微服务
++ 天气预报微服务查询天气信息，依赖于天气数据API微服务
++ 天气预报微服务提供的城市列表，依赖于城市数据API微服务
 
 6. Introduce auto-scaling.
 ![micro-service](https://github.com/jeness/spring-cloud/raw/master/micro-weather-all-in-one/readmeImage/micro-service.png)
